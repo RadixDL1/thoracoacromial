@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Vazquez",
+    "age": 35,
+    "address": {
+        "street": "Melissa Alley",
+        "city": "East Thomasview",
+        "state": "Arkansas",
+        "zip": "87061"
+    },
+    "contact": {
+        "phone": "788.974.0375x87459",
+        "servicePhone": "800715722"
+    },
+    "birthday": "1990-09-11",
+    "ip": "144.130.7.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Visit system bar sure scientist how.\nThrough live worry teach store federal. Cut improve office computer. Drop stay never. Move recently late.",
+        "bio": "Pay stop present race history page staff. Majority again body program ready and. Artist high clear firm little help through task. Available minute foreign popular."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
