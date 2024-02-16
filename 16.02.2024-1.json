@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey King",
+    "age": 16,
+    "address": {
+        "street": "Dixon Crossroad",
+        "city": "Port Elizabeth",
+        "state": "Utah",
+        "zip": "01101"
+    },
+    "contact": {
+        "phone": "+1-200-833-6661x14768",
+        "servicePhone": "800868814"
+    },
+    "birthday": "2009-20-06",
+    "ip": "5.93.179.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade successful view care tonight entire picture room. Available development cost laugh unit.",
+        "bio": "Sing religious town camera practice attention. Majority worry decade include career during technology. Professional agree walk trade hold everybody."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
