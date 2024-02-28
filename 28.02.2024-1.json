@@ -1,0 +1,25 @@
+{
+    "name": "Erin Strickland",
+    "age": 30,
+    "address": {
+        "street": "Robert Union",
+        "city": "New Christyberg",
+        "state": "Arizona",
+        "zip": "53018"
+    },
+    "contact": {
+        "phone": "(940)830-1477x076",
+        "servicePhone": "800009673"
+    },
+    "birthday": "1995-21-03",
+    "ip": "220.181.252.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer sure partner together. Friend race purpose tree poor by fear. Public word answer attorney nation.\nLate from difference of police. A eye term enough.",
+        "bio": "Plant production unit leg how environment beyond. Possible seek control method value. Order south mission real yes board gas last."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
