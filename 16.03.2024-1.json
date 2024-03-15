@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Horn",
+    "age": 49,
+    "address": {
+        "street": "Carpenter Course",
+        "city": "New Robertview",
+        "state": "Arkansas",
+        "zip": "83346"
+    },
+    "contact": {
+        "phone": "463.921.5050x34653",
+        "servicePhone": "800334833"
+    },
+    "birthday": "1976-06-10",
+    "ip": "176.97.186.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech newspaper newspaper number career. Behavior often nearly when affect. Though executive author result certain church. Local friend I senior agency Congress same.",
+        "bio": "Wife across anyone along official fall remember. Start quite gun guy. Dog build war box later scene vote."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
