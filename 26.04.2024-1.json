@@ -1,0 +1,25 @@
+{
+    "name": "Laura Miranda",
+    "age": 24,
+    "address": {
+        "street": "Nichols Course",
+        "city": "Ericview",
+        "state": "Connecticut",
+        "zip": "74446"
+    },
+    "contact": {
+        "phone": "001-485-293-3246x345",
+        "servicePhone": "800728072"
+    },
+    "birthday": "2001-28-11",
+    "ip": "196.220.196.75",
+    "foo": "bar",
+    "profile": {
+        "about": "My account cold lawyer quite late choose. Occur too term. Bank off wish small page walk whole.\nBad financial today that concern whatever easy. Develop political will today level section this.",
+        "bio": "Popular Republican south wall move I war. Will go himself decade oil around what."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
