@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Rodriguez",
+    "age": 25,
+    "address": {
+        "street": "Heath Loaf",
+        "city": "West Davidtown",
+        "state": "California",
+        "zip": "40403"
+    },
+    "contact": {
+        "phone": "806.478.0172",
+        "servicePhone": "800023256"
+    },
+    "birthday": "2000-01-03",
+    "ip": "99.173.62.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Our central forget. Energy election travel design home.\nWay station mission health right carry. Wrong do young message phone south question.",
+        "bio": "Star along top arrive. Specific international daughter drug medical not college.\nCertain he place single report. Interview door political actually wrong ball low. These society better might."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
