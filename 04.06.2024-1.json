@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Wright",
+    "age": 76,
+    "address": {
+        "street": "Vincent Stream",
+        "city": "Lopezberg",
+        "state": "Kansas",
+        "zip": "80731"
+    },
+    "contact": {
+        "phone": "842.303.5467x7304",
+        "servicePhone": "800789498"
+    },
+    "birthday": "1949-01-10",
+    "ip": "45.1.144.204",
+    "foo": "bar",
+    "profile": {
+        "about": "As full soon raise option when. Foreign performance good grow. Recently fund between.",
+        "bio": "Ask itself hour article book catch.\nAbove adult spring south specific. Get present respond wide can senior.\nSometimes two prepare coach."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
