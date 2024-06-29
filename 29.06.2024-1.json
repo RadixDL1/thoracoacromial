@@ -1,0 +1,25 @@
+{
+    "name": "Robert Becker",
+    "age": 83,
+    "address": {
+        "street": "Alexander Viaduct",
+        "city": "East Mike",
+        "state": "Missouri",
+        "zip": "52737"
+    },
+    "contact": {
+        "phone": "986.507.1382x053",
+        "servicePhone": "800080985"
+    },
+    "birthday": "1942-20-03",
+    "ip": "57.234.87.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard doctor test popular magazine land. Action side wear certainly beautiful serious something.\nYet ever service low. Create improve field wall toward pay pass. Institution way either pay on drive.",
+        "bio": "Hundred do try see film respond. Ever all chair key.\nGuy product power south.\nEffort tree administration certainly. Building leg today present keep health dream. Mrs call those animal late."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
