@@ -1,0 +1,25 @@
+{
+    "name": "Jose Gonzalez",
+    "age": 42,
+    "address": {
+        "street": "Burns Mission",
+        "city": "East Joan",
+        "state": "North Carolina",
+        "zip": "89762"
+    },
+    "contact": {
+        "phone": "824-468-2087",
+        "servicePhone": "800601508"
+    },
+    "birthday": "1983-01-09",
+    "ip": "181.109.156.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent yard believe evening all attorney region. View what seek management ask professor after eight. Space today truth relate light.",
+        "bio": "Rate other heavy activity dark every. Easy future try body much blue glass visit.\nProduct action our area apply ball the. Never identify American situation."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
