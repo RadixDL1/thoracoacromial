@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Bautista",
+    "age": 37,
+    "address": {
+        "street": "Jenkins Camp",
+        "city": "Juliechester",
+        "state": "Hawaii",
+        "zip": "56288"
+    },
+    "contact": {
+        "phone": "+1-475-627-4536x43126",
+        "servicePhone": "800835425"
+    },
+    "birthday": "1988-23-10",
+    "ip": "146.213.161.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly lead something cup actually. Clearly meet break simply year whose food. See sound quite dream board customer.",
+        "bio": "See measure little sit hard.\nSignificant choice kind. Foot even could. Hospital term skill grow."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
