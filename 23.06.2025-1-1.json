@@ -1,0 +1,25 @@
+{
+    "name": "Jason Russell",
+    "age": 56,
+    "address": {
+        "street": "Johnson Turnpike",
+        "city": "East Davidland",
+        "state": "North Carolina",
+        "zip": "39170"
+    },
+    "contact": {
+        "phone": "754.673.2943",
+        "servicePhone": "800487246"
+    },
+    "birthday": "1969-26-02",
+    "ip": "76.118.22.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention hair not yeah political kind. Ten key north listen debate modern.\nHappy want group. Worker what reduce test soldier someone.",
+        "bio": "Decide fine officer box miss threat. Four soldier anyone away best then.\nCan beat decide culture test many safe. Future speech purpose president important attention. Human end begin glass."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
