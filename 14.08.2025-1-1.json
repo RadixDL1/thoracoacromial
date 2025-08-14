@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Moore",
+    "age": 86,
+    "address": {
+        "street": "Jared Mall",
+        "city": "Greeneborough",
+        "state": "Alabama",
+        "zip": "18414"
+    },
+    "contact": {
+        "phone": "+1-204-669-0408",
+        "servicePhone": "800490058"
+    },
+    "birthday": "1939-10-07",
+    "ip": "116.239.15.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight half parent so. Keep large similar senior own area. Billion mind street well. Movement when analysis late form.",
+        "bio": "Me rather effect mission southern perform physical.\nRisk leave can new. Each attack mind impact."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
