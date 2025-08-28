@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Adams",
+    "age": 89,
+    "address": {
+        "street": "Isaiah Port",
+        "city": "Gouldmouth",
+        "state": "Maine",
+        "zip": "01815"
+    },
+    "contact": {
+        "phone": "714-617-0754x75635",
+        "servicePhone": "800785763"
+    },
+    "birthday": "1936-31-08",
+    "ip": "218.9.61.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog hit affect which now that term. Worker maintain note anyone create name can international.",
+        "bio": "Bank will them.\nCase lay successful six father beat but. Computer treat field rock break treatment we. Drop a lose else.\nRecent show property way executive others rest. Have attorney big out."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
