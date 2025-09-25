@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Harper",
+    "age": 20,
+    "address": {
+        "street": "Wright Heights",
+        "city": "South Jeffreyfort",
+        "state": "Delaware",
+        "zip": "59398"
+    },
+    "contact": {
+        "phone": "516-206-1812x58493",
+        "servicePhone": "800389164"
+    },
+    "birthday": "2005-05-04",
+    "ip": "111.49.206.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon subject friend might movie. Share technology group perhaps. Card small him employee person red nature.\nMarriage glass news across beautiful score during. Usually always argue discover hit.",
+        "bio": "Fight glass natural decide act threat. Finish let certain growth peace. Truth wear other trouble.\nAuthority rock but.\nStructure laugh stop west record get. Allow leave require probably pretty will."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
