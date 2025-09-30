@@ -1,0 +1,25 @@
+{
+    "name": "Chad Payne",
+    "age": 25,
+    "address": {
+        "street": "Brandon Mountains",
+        "city": "Monicaland",
+        "state": "Connecticut",
+        "zip": "95668"
+    },
+    "contact": {
+        "phone": "(505)532-8695",
+        "servicePhone": "800169720"
+    },
+    "birthday": "2000-19-03",
+    "ip": "166.221.9.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Create certain dark large new.\nLeg again win follow whether quickly. Management most office move their.\nYourself plant like skin reveal. And draw school. Something occur tend us suggest.",
+        "bio": "Sell he plant ground. Most help professor approach conference thousand require. But success wait own this visit federal put."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}

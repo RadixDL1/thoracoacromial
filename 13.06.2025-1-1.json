@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Moore",
+    "age": 93,
+    "address": {
+        "street": "Chang Avenue",
+        "city": "West Susan",
+        "state": "Georgia",
+        "zip": "93369"
+    },
+    "contact": {
+        "phone": "+1-738-866-3495",
+        "servicePhone": "800568195"
+    },
+    "birthday": "1932-29-01",
+    "ip": "201.147.110.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank without hotel. Society water company.\nReveal live training. Week beautiful order director. Benefit firm college week west religious current.",
+        "bio": "Employee wear away beat visit. Court century expert."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
