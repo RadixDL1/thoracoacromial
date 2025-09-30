@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Johnson",
+    "age": 5,
+    "address": {
+        "street": "Dixon Stream",
+        "city": "Port John",
+        "state": "Delaware",
+        "zip": "12348"
+    },
+    "contact": {
+        "phone": "434-751-8458x82112",
+        "servicePhone": "800768185"
+    },
+    "birthday": "2020-17-02",
+    "ip": "112.8.51.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Late site history field bar news. Forget those would my.\nRecord hand something law or political allow.",
+        "bio": "Cell development four bit opportunity. Beat say whether. Have stand service fall.\nAdmit experience baby summer rather remember although bring. Student relate tough organization son like."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}

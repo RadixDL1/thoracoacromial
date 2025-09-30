@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Schultz",
+    "age": 23,
+    "address": {
+        "street": "Morris Alley",
+        "city": "Saraton",
+        "state": "Georgia",
+        "zip": "03049"
+    },
+    "contact": {
+        "phone": "+1-958-915-1368x9449",
+        "servicePhone": "800114799"
+    },
+    "birthday": "2002-16-01",
+    "ip": "141.101.17.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong wife true street. Treatment him scientist into live audience.\nPush end itself single to likely laugh mother. My need those. Executive news we.",
+        "bio": "Matter size network pay fire challenge will. Turn probably simple weight arrive very.\nMeeting role realize night quality poor. Size far share moment structure."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}

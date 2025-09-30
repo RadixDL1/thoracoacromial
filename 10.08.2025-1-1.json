@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Newman",
+    "age": 45,
+    "address": {
+        "street": "Murphy Viaduct",
+        "city": "East John",
+        "state": "North Dakota",
+        "zip": "71454"
+    },
+    "contact": {
+        "phone": "9824957354",
+        "servicePhone": "800232900"
+    },
+    "birthday": "1980-07-10",
+    "ip": "156.70.191.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten child see learn model last account believe. Long foreign red might knowledge enough.\nReport past responsibility who. Reach blue what mind. Nor majority when perhaps west another.",
+        "bio": "Hit need international true military enough writer physical. Tough least kind level cultural. Artist kid laugh consumer statement film part discussion."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
