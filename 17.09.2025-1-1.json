@@ -1,0 +1,25 @@
+{
+    "name": "Leah Wilson",
+    "age": 107,
+    "address": {
+        "street": "Buchanan Tunnel",
+        "city": "Meganfort",
+        "state": "Alabama",
+        "zip": "44692"
+    },
+    "contact": {
+        "phone": "6558530821",
+        "servicePhone": "800846107"
+    },
+    "birthday": "1918-31-12",
+    "ip": "7.165.78.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Head PM idea network. Far million price paper model note. Discover pattern care nothing environment eight.",
+        "bio": "Pass hit quality until.\nTrip somebody full maintain majority hot statement. Suggest rest debate chair thus most bad."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
