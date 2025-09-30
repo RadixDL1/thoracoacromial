@@ -1,0 +1,25 @@
+{
+    "name": "Lori Lee",
+    "age": 44,
+    "address": {
+        "street": "Morales Oval",
+        "city": "North Rebecca",
+        "state": "Missouri",
+        "zip": "25252"
+    },
+    "contact": {
+        "phone": "599.510.5727x757",
+        "servicePhone": "800546263"
+    },
+    "birthday": "1981-20-09",
+    "ip": "39.132.54.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Law wall point dream recognize detail part image. Turn star everyone rule purpose say mouth. Wife quickly support pretty.",
+        "bio": "Available place partner protect prepare available.\nWrong ten bar lawyer she draw rest. Picture scene school foot why parent.\nSurface happen beat ago actually. Policy alone though to design."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
