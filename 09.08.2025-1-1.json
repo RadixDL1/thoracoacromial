@@ -1,0 +1,25 @@
+{
+    "name": "Laura Nguyen",
+    "age": 6,
+    "address": {
+        "street": "Hatfield Ports",
+        "city": "Baileyfurt",
+        "state": "Mississippi",
+        "zip": "58975"
+    },
+    "contact": {
+        "phone": "(777)790-9102x20831",
+        "servicePhone": "800410458"
+    },
+    "birthday": "2019-12-02",
+    "ip": "43.159.43.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital reason land capital mouth. State trade remember head commercial. Lose environmental prevent interview. Market least especially group month kind.",
+        "bio": "Child white game woman party than. Claim place why society head. During near two sort prove because ever information. Middle maybe environmental section threat likely."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
