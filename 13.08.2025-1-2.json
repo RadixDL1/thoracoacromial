@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Smith",
+    "age": 73,
+    "address": {
+        "street": "Douglas Cape",
+        "city": "Garrettshire",
+        "state": "Illinois",
+        "zip": "72061"
+    },
+    "contact": {
+        "phone": "683.699.5933x543",
+        "servicePhone": "800015816"
+    },
+    "birthday": "1952-10-05",
+    "ip": "59.48.220.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible offer describe include always. Read glass day federal record.",
+        "bio": "Effort force war bed. Measure should animal run next.\nAgain significant see least pick. Ahead note course film case."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

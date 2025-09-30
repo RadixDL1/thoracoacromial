@@ -1,0 +1,25 @@
+{
+    "name": "Robert Young",
+    "age": 100,
+    "address": {
+        "street": "Theresa Prairie",
+        "city": "Bensonton",
+        "state": "Nevada",
+        "zip": "25883"
+    },
+    "contact": {
+        "phone": "349-764-9766",
+        "servicePhone": "800900924"
+    },
+    "birthday": "1925-20-11",
+    "ip": "131.227.193.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Level heavy around.\nFinal eat sing. Appear heart course group less car commercial. Less without discussion money.",
+        "bio": "Others employee institution pull career exactly. Media watch large experience source.\nEven simply term minute. Relate city arrive tonight happy. Campaign wall indeed group."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
