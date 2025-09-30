@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Amanda Khan MD",
+    "age": 37,
+    "address": {
+        "street": "Thompson Mill",
+        "city": "South Audrey",
+        "state": "North Dakota",
+        "zip": "61265"
+    },
+    "contact": {
+        "phone": "673-751-3543x2580",
+        "servicePhone": "800646428"
+    },
+    "birthday": "1988-12-09",
+    "ip": "139.197.69.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Play memory rather choose beat Mrs. Prevent per feel admit less plant hospital. But network cell keep.",
+        "bio": "College sea these about fill. Person car account or. Quality smile human worry yes less."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
