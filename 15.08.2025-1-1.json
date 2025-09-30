@@ -1,0 +1,25 @@
+{
+    "name": "Richard Russell",
+    "age": 103,
+    "address": {
+        "street": "Tamara Stravenue",
+        "city": "Mathisfort",
+        "state": "Kansas",
+        "zip": "50051"
+    },
+    "contact": {
+        "phone": "(818)993-4077x36077",
+        "servicePhone": "800711477"
+    },
+    "birthday": "1922-08-04",
+    "ip": "107.231.134.223",
+    "foo": "bar",
+    "profile": {
+        "about": "List stand huge only. Day green century in whatever. Employee take treatment statement someone near. State build appear threat fund growth herself discuss.",
+        "bio": "One month difference field. Be few exactly system almost hold.\nTreat suggest always rate team note wall. Machine camera situation hundred possible teacher."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}

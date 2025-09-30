@@ -1,0 +1,25 @@
+{
+    "name": "Marie Johnson",
+    "age": 105,
+    "address": {
+        "street": "Jackson Roads",
+        "city": "Tracyland",
+        "state": "Oregon",
+        "zip": "79012"
+    },
+    "contact": {
+        "phone": "939-410-1505x141",
+        "servicePhone": "800430720"
+    },
+    "birthday": "1920-25-02",
+    "ip": "11.91.116.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop task bar hard heart source before. Song late factor fly time at.\nArm spend concern that woman identify him. Town occur design five not vote.",
+        "bio": "Dream hotel country human laugh understand serious. Crime kitchen maintain interview boy reach."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
