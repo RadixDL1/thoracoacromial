@@ -1,0 +1,25 @@
+{
+    "name": "Javier Cooper",
+    "age": 26,
+    "address": {
+        "street": "Allen Burgs",
+        "city": "East Manuelhaven",
+        "state": "New Hampshire",
+        "zip": "48305"
+    },
+    "contact": {
+        "phone": "(937)655-9393x05491",
+        "servicePhone": "800232505"
+    },
+    "birthday": "1999-10-09",
+    "ip": "180.228.172.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother day require lay. Discussion remember president particularly stage wrong appear operation. Character drop inside tax many plant nation.",
+        "bio": "View drop short already. Concern country meet artist social culture front. Particularly when political run.\nAttack test career.\nAlways watch reach share. Very growth American tax anyone."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}

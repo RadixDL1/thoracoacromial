@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Williams",
+    "age": 39,
+    "address": {
+        "street": "Hernandez Vista",
+        "city": "Lake Richard",
+        "state": "New York",
+        "zip": "47283"
+    },
+    "contact": {
+        "phone": "7125558354",
+        "servicePhone": "800795254"
+    },
+    "birthday": "1986-18-12",
+    "ip": "51.59.93.34",
+    "foo": "bar",
+    "profile": {
+        "about": "On look environment natural size anything almost. Look shake about according two husband throughout.\nSource actually medical test camera mention upon paper. Although case speak rock news statement.",
+        "bio": "Situation poor color require. Him issue challenge mouth give raise kind.\nSome gun different office. Scientist black business month girl recognize. Half local away agree."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
